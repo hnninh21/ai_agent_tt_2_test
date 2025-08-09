@@ -1,0 +1,337 @@
+.plan-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #3b82f6, #4f46e5);
+  padding: 2.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+.plan-card {
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.plan-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.error-message {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.goal-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.goal-item {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: #f9fafb;
+}
+
+.goal-item:hover {
+  background: #e5e7eb;
+}
+
+.generate-plan-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.generate-plan-button:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.generate-plan-button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.plan-group {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background: #fafafa;
+}
+
+.plan-group-header {
+  background: #ecf0f1;
+  padding: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1f2937;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  transition: background 0.3s;
+}
+
+.plan-group-header:hover {
+  background: #e5e7eb;
+}
+
+.plan-group-content {
+  padding: 1rem;
+  margin-top: 0.5rem;
+  border-left: 2px solid #3498db;
+}
+
+.plan-item {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-top: 1rem;
+}
+
+.plan-table th {
+  background: #f3f4f6;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #1f2937;
+  border-bottom: 2px solid #d1d5db;
+  font-size: 0.875rem;
+}
+
+.plan-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.875rem;
+}
+
+.plan-table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.plan-table tr:hover {
+  background: #e5e7eb;
+}
+
+.plan-table th:nth-child(1),
+.plan-table td:nth-child(1) {
+  width: 15%;
+}
+
+.plan-table th:nth-child(2),
+.plan-table td:nth-child(2) {
+  width: 15%;
+}
+
+.plan-table th:nth-child(3),
+.plan-table td:nth-child(3) {
+  width: 20%;
+}
+
+.plan-table th:nth-child(4),
+.plan-table td:nth-child(4) {
+  width: 25%;
+}
+
+.plan-table th:nth-child(5),
+.plan-table td:nth-child(5) {
+  width: 25%;
+}
+
+.activity-cell,
+.reason-cell {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.activity-cell:hover,
+.reason-cell:hover {
+  cursor: pointer;
+}
+
+.no-plan-message {
+  color: #6b7280;
+  font-style: italic;
+  font-size: 1rem;
+  text-align: center;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+}
+
+.suggested-resources {
+  white-space: pre-wrap;
+  background: #f9fafb;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px dashed #d1d5db;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.knowledge-gaps {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.analyze-progress-button,
+.update-progress-button,
+.study-with-ai-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.analyze-progress-button {
+  background: #2ecc71;
+  color: white;
+}
+
+.analyze-progress-button:hover {
+  background: #27ae60;
+}
+
+.update-progress-button {
+  background: #f39c12;
+  color: white;
+}
+
+.update-progress-button:hover {
+  background: #e67e22;
+}
+
+.study-with-ai-button {
+  background: #2ecc71;
+  color: white;
+}
+
+.study-with-ai-button:hover {
+  background: #27ae60;
+}
+
+.week-header {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  background: #e5e7eb;
+  border-radius: 0.5rem;
+}
+
+.progress-bar-container {
+  width: 100%;
+  background: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar-fill {
+  background: #3b82f6;
+  height: 100%;
+  transition: width 0.3s ease-in-out;
+}
+
+.loading {
+  text-align: center;
+  padding: 1rem;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+  color: #4b5563;
+  font-size: 1.5rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .plan-container {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .plan-card {
+    padding: 1rem;
+  }
+
+  .plan-title {
+    font-size: 1.5rem;
+  }
+
+  .plan-group-header,
+  .week-header {
+    font-size: 1rem;
+  }
+
+  .plan-item {
+    padding: 0.75rem;
+  }
+
+  .plan-table {
+    overflow-x: auto;
+  }
+
+  .plan-table th,
+  .plan-table td {
+    min-width: 120px;
+  }
+}

@@ -1,0 +1,49 @@
+.chat-message {
+  margin-bottom: 0.75rem; /* Tương tự margin-bottom trong form-group */
+  animation: fadeIn 0.3s ease-in; /* Animation từ mẫu LoginPage/ChapterForm */
+}
+
+.chat-bubble {
+  display: inline-block;
+  padding: 0.75rem; /* Padding tương tự form-input */
+  border-radius: 0.5rem; /* Border-radius nhất quán với inputs/buttons */
+  max-width: 80%;
+  font-size: 1rem;
+  color: #1f2937; /* Text color từ title/form-label */
+  transition: transform 0.2s, box-shadow 0.3s; /* Transition tương tự button */
+}
+
+.chat-bubble:hover {
+  transform: translateY(-2px); /* Hover effect như button */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow nhẹ như card */
+}
+
+.chat-bubble-user {
+  background: #dcf8c6; /* Màu user từ inline cũ, tương tự success-message */
+  text-align: right; /* Phải cho user */
+}
+
+.chat-bubble-ai {
+  background: #f1f0f0; /* Màu AI từ inline cũ, tương tự grays */
+  text-align: left; /* Trái cho AI */
+}
+
+/* Responsive cho mobile, tương tự Header.css */
+@media (max-width: 768px) {
+  .chat-bubble {
+    max-width: 90%; /* Tăng width cho màn hình nhỏ */
+    padding: 0.5rem;
+  }
+}
+
+/* Animation từ mẫu */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

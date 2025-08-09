@@ -1,0 +1,261 @@
+.subjects-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #3b82f6, #4f46e5);
+  padding: 2.5rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.subjects-card {
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.subjects-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.error-message {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.toggle-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-bottom: 1.5rem;
+}
+
+.toggle-button:hover {
+  background: #1d4ed8;
+}
+
+.subjects-list {
+  margin-top: 1.5rem;
+}
+
+.list-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.empty-message {
+  text-align: center;
+  color: #4b5563;
+  font-size: 1rem;
+  padding: 1rem;
+}
+
+.subject-item {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 1rem;
+}
+
+.subject-item details {
+  cursor: pointer;
+}
+
+.subject-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #1f2937;
+  padding: 0.75rem;
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+  transition: background 0.3s;
+}
+
+.subject-header:hover {
+  background: #e5e7eb;
+}
+
+.subject-header .icon {
+  color: #2563eb;
+}
+
+.subject-details {
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.schedule-sub-list,
+.chapter-list,
+.roadmap-list {
+  list-style: disc;
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.roadmap-list li {
+  margin-bottom: 0.5rem;
+}
+
+.roadmap-list ul {
+  list-style: circle;
+  margin-left: 1.5rem;
+}
+
+.add-chapter-button,
+.generate-roadmap-button,
+.update-progress-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 0.5rem;
+}
+
+.add-chapter-button:hover,
+.generate-roadmap-button:hover,
+.update-progress-button:hover {
+  background: #15803d;
+}
+
+.progress-bar-container {
+  width: 100%;
+  background: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar-fill {
+  background: #3b82f6;
+  height: 100%;
+  transition: width 0.3s ease-in-out;
+}
+
+.loading {
+  text-align: center;
+  padding: 1rem;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+  color: #4b5563;
+  font-size: 1.5rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .subjects-container {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .subjects-card {
+    padding: 1rem;
+  }
+
+  .subjects-title {
+    font-size: 1.5rem;
+  }
+
+  .list-title {
+    font-size: 1.125rem;
+  }
+
+  .subject-header {
+    font-size: 1rem;
+  }
+
+  .subject-details {
+    padding: 0.75rem;
+  }
+  .subject-actions {
+  display: flex;
+  gap: 0.5rem; /* Khoảng cách giữa các nút */
+  margin-top: 0.5rem;
+}
+
+.chat-subject-button {
+  display: flex;
+  align-items: center;
+  padding: 0.875rem;
+  background: #2563eb; /* Màu nền từ toggle-button */
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  text-decoration: none; /* Bỏ gạch chân link */
+  transition: background 0.3s, transform 0.2s; /* Hiệu ứng từ toggle-button */
+}
+
+.chat-subject-button:hover {
+  background: #1d4ed8; /* Hover từ toggle-button */
+  transform: translateY(-2px);
+}
+
+.chapter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.chapter-exercise-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.chapter-exercise-button:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+.chapter-exercise-button .icon {
+  color: white;
+}
+}
